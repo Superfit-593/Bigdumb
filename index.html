@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Big Dumb Project Proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300;1,9..40,400;1,9..40,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a playful special delivery for a media agency, then the proposal itself
+   IDEA a pigeon post letter that opens into the real proposal
+   PICTURE Kabootar flying the sealed letter in, then the A4 pages exactly as designed
+   COLOUR the proposal's deep green #063533 radial ground, teal #99D8E3, Supershyft red #CC203B
+   TYPE DM Sans, the proposal's own face
+   LAYOUT letter screen first; then one centred column of A4 pages, Kabootar perched at the side */
+:root{color-scheme:dark}
+html,body{height:100%;margin:0}
+body{background:#04201f;color:#ecf7f5;font-family:"DM Sans",system-ui,sans-serif;overflow:hidden}
+.bg{position:fixed;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 46%,#0e504b 0%,#073634 45%,#032221 100%)}
+.bg::after{content:"";position:absolute;left:50%;top:48%;width:1100px;height:700px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(153,216,227,.12),transparent);pointer-events:none}
+.ui{font:500 15px/1.2 "DM Sans",system-ui,sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid rgba(153,216,227,.45);background:rgba(4,32,31,.55);color:#ecf7f5;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.ui:hover{background:rgba(153,216,227,.16)}
+.ui:focus-visible,.env:focus-visible,.bird:focus-visible{outline:2px solid #99D8E3;outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<!-- ============ PROPOSAL VIEW ============ -->
+<style>
+.pv{position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;scroll-behavior:smooth;visibility:hidden}
+.pv.on{visibility:visible}
+.col{display:flex;flex-direction:column;align-items:center;gap:36px;padding:40px 16px 120px}
+.pw{position:relative;width:calc(794px * var(--s,1));height:calc(1123px * var(--s,1));flex:none}
+.sheet{position:absolute;left:0;top:0;width:794px;height:1123px;transform:scale(var(--s,1));transform-origin:0 0;box-shadow:0 30px 70px rgba(0,8,8,.55),0 0 0 1px rgba(255,255,255,.06);background:#fff;color:#063533;font-size:16px;line-height:normal;text-align:left;overflow:hidden}
+.sheet .page *{box-sizing:border-box}.sheet .page{box-sizing:border-box}
+.sheet a{color:#CC203B;text-decoration:none}
+.bar{position:fixed;left:20px;bottom:18px;display:flex;gap:8px;align-items:center;z-index:12}
+.bar .ui{min-width:44px;padding:0 14px}
+.bar .n{font:500 14px "DM Sans",sans-serif;padding:0 12px;min-height:44px;display:grid;place-items:center;border-radius:99px;background:rgba(4,32,31,.55);border:1px solid rgba(153,216,227,.25);white-space:nowrap}
+.tr{position:fixed;top:16px;right:16px;z-index:12}
+</style>
+<main class="pv" id="pv" aria-label="Proposal">
+ <div class="col" id="col">
+  <div class="pw" id="p1"><div class="sheet"><div style="width: 210mm; height: 297mm; overflow: hidden; font-family: 'DM Sans', sans-serif">
+<section class="page" data-screen-label="01" style="width: 100%; height: 100%; background: #FFFFFF; color: #063533; font-family: 'DM Sans',sans-serif; padding: 14mm 16mm; display: flex; flex-direction: column">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:4mm;border-bottom:1px solid rgba(153,216,227,0.25);">
+    <img src="a/tbdp.png" alt="The Big Dumb Project" style="height:15mm;width:auto;object-fit:contain;border-radius:1.5mm;">
+    <img src="a/ss-red.png" alt="Supershyft" style="height:12mm;width:12mm;object-fit:contain;">
+  </div>
+
+  <h1 style="font-family: 'DM Sans',sans-serif; font-weight: 400; font-size: 26pt; line-height: 1.2; margin: 12mm 0 6mm 0; color: #063533">Dear HR,<br data-om-id="494df63f:15"><em data-om-id="494df63f:16" style="font-style: italic; color: rgb(6, 53, 51); font-weight: 400">Welcome.</em></h1>
+  <div style="height:1px;background:rgba(153,216,227,0.25);margin-bottom:8mm;"></div>
+
+  <p style="font-size: 9.5pt; line-height: 1.65; color: #063533; margin: 0 0 5mm 0; max-width: 145mm">Thank you for considering us for The Big Dumb Project team's Personalised Health Programme this year. A team that does its best work at full energy deserves health data to match.</p>
+  <p style="font-size: 9.5pt; line-height: 1.65; color: #063533; margin: 0 0 10mm 0; max-width: 145mm">We will not just provide your employees with annual check-ups; we will transform them into a preventive, Bio-AI-powered health experience.</p>
+
+  <div style="background: #F3F3F4; border: 1px solid rgba(153,216,227,0.2); border-left: 2.5px solid #CC203B; border-radius: 2px; padding: 6mm 7mm; margin-bottom: 8mm">
+    <div style="display:flex;align-items:center;gap:2mm;margin-bottom:3.5mm;">
+      <span style="width:4px;height:4px;border-radius:50%;background:#CC203B;display:inline-block;"></span>
+      <span style="font-size: 7.5pt; font-weight: 500; letter-spacing: 0.2em; color: #063533; text-transform: uppercase">Program Thesis</span>
+    </div>
+    <h2 style="font-family: 'DM Sans',sans-serif; font-weight: 700; font-size: 13pt; margin: 0 0 3mm 0; color: #063533">From checkup to health transformation.</h2>
+    <p style="font-size: 9pt; line-height: 1.6; color: #063533; margin: 0; max-width: 155mm">Each employee receives a clinically comprehensive screening backed by Bio-AI intelligence: predicting risks, scoring metabolic health and delivering personalised insights that drive real lifestyle change.</p>
+  </div>
+
+  <div style="display:flex;gap:4mm;">
+    
+    <div style="flex: 1; position: relative; background: #F3F3F4; border: 1px solid rgba(153,216,227,0.2); border-radius: 2px; padding: 5mm">
+      <span style="position:absolute;top:3mm;right:3mm;width:3mm;height:3mm;border-top:1.5px solid #CC203B;border-right:1.5px solid #CC203B;"></span>
+      <div style="font-size: 6.5pt; font-weight: 500; letter-spacing: 0.16em; color: #063533; text-transform: uppercase; margin-bottom: 4mm"><b>Bio-AI Intelligence</b></div>
+      <div style="display:flex;align-items:baseline;gap:1.5mm;margin-bottom:2mm;"><span style="font-size: 19pt; color: #CC203B; font-weight: 700">10</span><span style="font-size: 7.5pt; color: #063533">models</span></div>
+      <div style="font-size: 8.5pt; font-weight: 700; color: #063533; margin-bottom: 2.5mm">Disease risk categories</div>
+      <div style="font-size: 7.5pt; line-height: 1.5; color: #063533">Predictive scoring across major metabolic and hormonal conditions.</div>
+    </div>
+    <div style="flex: 1; position: relative; background: #F3F3F4; border: 1px solid rgba(153,216,227,0.2); border-radius: 2px; padding: 5mm">
+      <span style="position:absolute;top:3mm;right:3mm;width:3mm;height:3mm;border-top:1.5px solid #CC203B;border-right:1.5px solid #CC203B;"></span>
+      <div style="font-size: 6.5pt; font-weight: 500; letter-spacing: 0.16em; color: #063533; text-transform: uppercase; margin-bottom: 4mm"><b>Actionable Insights</b></div>
+      <div style="display:flex;align-items:baseline;gap:1.5mm;margin-bottom:2mm;"><span style="font-size: 19pt; font-weight: 700; color: #CC203B">HR</span><span style="font-size: 7.5pt; color: #063533">tools</span></div>
+      <div style="font-size: 8.5pt; font-weight: 700; color: #063533; margin-bottom: 2.5mm">Dashboard &amp; analytics</div>
+      <div style="font-size: 7.5pt; line-height: 1.5; color: #063533">Workforce reporting plus individual Bio-AI risk scoring.</div>
+    </div><div style="flex: 1; position: relative; background: #F3F3F4; border: 1px solid rgba(153,216,227,0.2); border-radius: 2px; padding: 5mm">
+      <span style="position:absolute;top:3mm;right:3mm;width:3mm;height:3mm;border-top:1.5px solid #CC203B;border-right:1.5px solid #CC203B;"></span>
+      <div style="font-size: 6.5pt; font-weight: 500; letter-spacing: 0.16em; color: #063533; text-transform: uppercase; margin-bottom: 4mm"><b>Clinically Comprehensive</b></div>
+      <div style="display:flex;flex-wrap:nowrap;align-items:baseline;gap:1.5mm;margin-bottom:2mm;white-space:nowrap;"><span style="font-size: 19pt; font-weight: 700; color: #CC203B; white-space: nowrap; flex: 0 0 auto">69‑99</span><span style="font-size: 7.5pt; color: #063533; white-space: nowrap; flex: 0 0 auto">parameters</span></div>
+      <div style="font-size: 8.5pt; font-weight: 700; color: #063533; margin-bottom: 2.5mm">Up to 12 health categories</div>
+      <div style="font-size: 7.5pt; line-height: 1.5; color: #063533">One single blood collection; panel tailored by employee gender.</div>
+    </div>
+  </div>
+
+  <div style="margin-top:auto;padding-top:4mm;display:flex;justify-content:space-between;">
+    <span style="font-size: 6.5pt; letter-spacing: 0.2em; color: rgba(6,53,51,0.55); text-transform: uppercase">The Big Dumb Project · SUPERSHYFT</span>
+    <span style="font-size: 6.5pt; letter-spacing: 0.15em; color: rgba(6,53,51,0.55)">01 / 08</span>
+  </div>
+</section>
+</div></div></div>
+  <div class="pw" id="p2"><div class="sheet"><div style="width: 210mm; height: 297mm; overflow: hidden; font-family: 'DM Sans', sans-serif">
+<section class="page" data-screen-label="02" style="width: 100%; height: 100%; background: #063533; color: #063533; font-family: 'DM Sans',sans-serif; padding: 14mm 16mm; display: flex; flex-direction: column">
+  <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 4mm; border-bottom: 1px solid rgba(153,216,227,0.25)">
+    <img src="a/tbdp-white.png" alt="The Big Dumb Project" style="height:15mm;width:auto;object-fit:contain;">
+    <img src="a/ss-white.png" alt="Supershyft" style="height:12mm;width:12mm;object-fit:contain;">
+  </div>
+
+  <h1 style="font-weight: 400; font-size: 24pt; line-height: 1.2; margin: 7mm 0 4mm 0; color: #FFFFFF">Value Added <em style="font-style: italic; color: #FFFFFF">Services</em></h1>
+  <p style="font-size: 9.5pt; line-height: 1.65; color: #FFFFFF; margin: 0 0 5mm 0; max-width: 160mm">A curated layer of analytics, care and experience, included at no additional cost for every employee at The Big Dumb Project enrolled in the Personalised Health Programme. The Wellness Goodie Bag comes with the Elite Performance packages.</p>
+
+  <div style="background: rgba(255,255,255,0.04); border-radius: 2px; padding: 5mm 6mm; margin-bottom: 4mm; position: relative">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:6mm;margin-bottom:3mm;">
+      <h2 style="font-size: 11pt; font-weight: 700; margin: 0; color: #99D8E3">Supershyft App Included for every employee enrolled</h2>
+      <span style="font-size:6.8pt;font-weight:700;letter-spacing:0.14em;color:#FFFFFF;background:#CC203B;padding:1.6mm 3.5mm;border-radius:99px;white-space:nowrap;">INCLUDED</span>
+    </div>
+    <p style="font-size: 8.7pt; line-height: 1.6; color: #FFFFFF; margin: 0; max-width: 150mm">Every employee will receive access to the Supershyft application, where they can securely view and track their health journey. The app provides Bio-AI-powered health analytics including <b>Bio Age, Fitness Score, Lifestyle Score, Nutrition Score, disease risk trends, personalised actionable insights, and recommendations</b> to help employees continuously improve their health beyond the annual check-up.</p>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:3mm;">
+    
+    <div style="background: rgba(255,255,255,0.04); border-radius: 2px; padding: 3.5mm 5mm; display: flex; gap: 5mm; align-items: flex-start">
+      <span style="font-size: 8pt; font-weight: 700; color: #99D8E3; min-width: 7mm; padding-top: 1mm">01</span>
+      <span style="width: 9mm; height: 9mm; border-radius: 2px; display: flex; align-items: center; justify-content: center; flex: 0 0 9mm; border: 1px solid #FFFFFF">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6"><circle cx="12" cy="12" r="2.4"></circle><circle cx="5" cy="6" r="1.8"></circle><circle cx="19" cy="6" r="1.8"></circle><circle cx="5" cy="18" r="1.8"></circle><circle cx="19" cy="18" r="1.8"></circle><line x1="6.5" y1="7.2" x2="10.2" y2="10.6"></line><line x1="17.5" y1="7.2" x2="13.8" y2="10.6"></line><line x1="6.5" y1="16.8" x2="10.2" y2="13.4"></line><line x1="17.5" y1="16.8" x2="13.8" y2="13.4"></line></svg>
+      </span>
+      <div>
+        <div style="font-size: 10.5pt; font-weight: 700; color: #99D8E3; margin-bottom: 1.5mm">Bio-AI Intelligence</div>
+        <p style="font-size: 8.5pt; line-height: 1.6; color: #FFFFFF; margin: 0">AI-powered predictive health analytics including metabolic health scoring, disease risk assessment, early detection insights, trend analysis, and personalised recommendations generated from each employee's health data.</p>
+      </div>
+    </div><div style="background: rgba(255,255,255,0.04); border-radius: 2px; padding: 3.5mm 5mm; display: flex; gap: 5mm; align-items: flex-start">
+      <span style="font-size: 8pt; font-weight: 700; color: #99D8E3; min-width: 7mm; padding-top: 1mm">02</span>
+      <span style="width: 9mm; height: 9mm; border-radius: 2px; display: flex; align-items: center; justify-content: center; flex: 0 0 9mm; border: 1px solid #FFFFFF">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6"><rect x="3" y="3.5" width="18" height="17" rx="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9.5" y1="9" x2="9.5" y2="20.5"></line></svg>
+      </span>
+      <div>
+        <div style="font-size: 10.5pt; font-weight: 700; color: #99D8E3; margin-bottom: 1.5mm">HR Dashboard</div>
+        <p style="font-size: 8.5pt; line-height: 1.6; color: #FFFFFF; margin: 0">A dedicated organisational health dashboard providing leadership with <b>workforce-wide health analytics, disease risk distribution, participation trends and actionable recommendations</b> to improve employee well-being, productivity, and overall organisational health.</p>
+      </div>
+    </div><div style="background: rgba(255,255,255,0.04); border-radius: 2px; padding: 3.5mm 5mm; display: flex; gap: 5mm; align-items: flex-start">
+      <span style="font-size: 8pt; font-weight: 700; color: #99D8E3; min-width: 7mm; padding-top: 1mm">03</span>
+      <span style="width: 9mm; height: 9mm; border-radius: 2px; display: flex; align-items: center; justify-content: center; flex: 0 0 9mm; border: 1px solid #FFFFFF">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" aria-hidden="true"><path d="M6 3v6a5 5 0 0 0 10 0V3"></path><path d="M11 14v2a5 5 0 0 0 10 0v-2"></path><circle cx="21" cy="12" r="1.6"></circle></svg>
+      </span>
+      <div>
+        <div style="font-size: 10.5pt; font-weight: 700; color: #99D8E3; margin-bottom: 1.5mm">1:1 Doctor Consultation <span style="display: inline-block; font-size: 6.5pt; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(6, 53, 51); background: rgb(153, 216, 227); border-radius: 99px; padding: 0.8mm 2.5mm; margin-left: 2mm; vertical-align: middle">Included</span></div>
+        <p style="font-size: 8.5pt; line-height: 1.6; color: #FFFFFF; margin: 0">Included in every package: each employee meets a qualified doctor 1:1 to review their health report, understand identified risks, ask medical questions and receive personalised recommendations for follow-up care.</p>
+      </div>
+    </div><div style="background: rgba(255,255,255,0.04); border-radius: 2px; padding: 3.5mm 5mm; display: flex; gap: 5mm; align-items: flex-start">
+      <span style="font-size: 8pt; font-weight: 700; color: #99D8E3; min-width: 7mm; padding-top: 1mm">04</span>
+      <span style="width: 9mm; height: 9mm; border-radius: 2px; display: flex; align-items: center; justify-content: center; flex: 0 0 9mm; border: 1px solid #FFFFFF">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="7" width="19" height="11" rx="4"></rect><line x1="7" y1="10.5" x2="7" y2="14.5"></line><line x1="5" y1="12.5" x2="9" y2="12.5"></line><circle cx="16" cy="11.5" r="0.9"></circle><circle cx="18" cy="13.5" r="0.9"></circle></svg>
+      </span>
+      <div>
+        <div style="font-size: 10.5pt; font-weight: 700; color: #99D8E3; margin-bottom: 1.5mm">The Health Arcade <span style="display: inline-block; font-size: 6.5pt; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(6, 53, 51); background: rgb(153, 216, 227); border-radius: 99px; padding: 0.8mm 2.5mm; margin-left: 2mm; vertical-align: middle">Included</span></div>
+        <p style="font-size: 8.5pt; line-height: 1.6; color: #FFFFFF; margin: 0">Included in every package: screening day becomes an on-site experience with Longevity, Glow-Up and Game zones, a Health Bar, a branded photo booth and a takeaway Health Passport.</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top:auto;padding-top:4mm;display:flex;justify-content:space-between;">
+    <span style="font-size: 6.5pt; letter-spacing: 0.2em; color: rgba(153,216,227,0.7); text-transform: uppercase">The Big Dumb Project · SUPERSHYFT</span>
+    <span style="font-size: 6.5pt; letter-spacing: 0.15em; color: rgba(153,216,227,0.7)">02 / 08</span>
+  </div>
+</section>
+</div></div></div>
+  <div class="pw" id="p3"><div class="sheet"><div style="width: 210mm; height: 297mm; overflow: hidden; font-family: 'DM Sans', sans-serif">
+<section class="page" data-screen-label="03" style="width: 100%; height: 100%; background: #FFFFFF; color: #063533; font-family: 'DM Sans',sans-serif; padding: 14mm 16mm; display: flex; flex-direction: column">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:4mm;border-bottom:1px solid rgba(153,216,227,0.25);">
+    <img src="a/tbdp.png" alt="The Big Dumb Project" style="height:15mm;width:auto;object-fit:contain;border-radius:1.5mm;">
+    <img src="a/ss-red.png" alt="Supershyft" style="height:12mm;width:12mm;object-fit:contain;">
+  </div>
+
+  <h1 style="font-weight: 400; font-size: 24pt; line-height: 1.2; margin: 10mm 0 5mm 0; color: #063533">See Supershyft in <em style="font-style: italic; color: #063533">Action</em></h1>
+  <p style="font-size: 9.5pt; line-height: 1.65; color: #063533; margin: 0 0 9mm 0; max-width: 160mm">A closer look at the two experiences every employee at The Big Dumb Project and HR leader will use throughout the Personalised Health Programme.</p>
+
+  <div style="margin-bottom:8mm;">
+    <div style="display:flex;align-items:baseline;gap:3mm;margin-bottom:1.5mm;">
+      <span style="width:4px;height:4px;border-radius:50%;background:#CC203B;display:inline-block;"></span>
+      <span style="font-size: 10.5pt; font-weight: 700; color: #CC203B">Supershyft Employee App</span>
+    </div>
+    <p style="font-size: 8.5pt; line-height: 1.55; color: #063533; margin: 0 0 4mm 5mm; max-width: 150mm">Bio Age, Bio-AI disease risk, blood markers and personalised insights, in every employee's pocket.</p>
+    <div style="display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:3mm;">
+      
+      <img src="a/app-home.webp" alt="Supershyft app home and risk analysis screens" style="width: 207px; height: 203px; object-fit: cover; object-position: center; border-radius: 2px; border: 1px solid rgba(153,216,227,0.2)"><img src="a/app-package.webp" alt="Package details" style="width: 237px; height: 205px; object-fit: cover; object-position: center; border-radius: 2px; border: 1px solid rgba(153,216,227,0.2)">
+      <img src="a/app-markers.webp" alt="Blood markers" style="width: 216px; height: 203px; object-fit: cover; object-position: center; border-radius: 2px; border: 1px solid rgba(153,216,227,0.2)">
+    </div>
+  </div>
+
+  <div>
+    <div style="display:flex;align-items:baseline;gap:3mm;margin-bottom:1.5mm;">
+      <span style="width:4px;height:4px;border-radius:50%;background:#CC203B;display:inline-block;"></span>
+      <span style="font-size: 10.5pt; font-weight: 700; color: #CC203B">HR Dashboard</span>
+    </div>
+    <p style="font-size: 8.5pt; line-height: 1.55; color: #063533; margin: 0 0 4mm 5mm; max-width: 150mm">Workforce-wide health analytics, participation, and disease risk distribution for The Big Dumb Project leadership.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:3mm;">
+      <img src="a/hr-report.webp" alt="HR health intelligence report with executive ranking" style="grid-column:1 / span 2;width:100%;height:55mm;object-fit:cover;object-position:top;border-radius:2px;border:1px solid rgba(153,216,227,0.2);">
+      <img src="a/dash-employees.webp" alt="All employees" style="width:100%;height:40mm;object-fit:cover;object-position:top;border-radius:2px;border:1px solid rgba(153,216,227,0.2);">
+      <img src="a/dash-camp.webp" alt="HR health intelligence report" style="width:100%;height:40mm;object-fit:cover;object-position:top;border-radius:2px;border:1px solid rgba(153,216,227,0.2);">
+    </div>
+  </div>
+
+  <div style="margin-top:auto;padding-top:4mm;display:flex;justify-content:space-between;">
+    <span style="font-size: 6.5pt; letter-spacing: 0.2em; color: rgba(6,53,51,0.55); text-transform: uppercase">The Big Dumb Project · SUPERSHYFT</span>
+    <span style="font-size: 6.5pt; letter-spacing: 0.15em; color: rgba(6,53,51,0.55)">03 / 08</span>
+  </div>
+</section>
+</div></div></div>
+  <div class="pw" id="p4"><div class="sheet"><div style="width: 210mm; height: 297mm; overflow: hidden; font-family: 'DM Sans', sans-serif">
+<section class="page" data-screen-label="04" style="width:100%;height:100%;background:#FFFFFF;color:#063533;font-family:'DM Sans',sans-serif;padding:20mm 15mm;display:flex;flex-direction:column;">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:3mm;border-bottom:1px solid rgba(6,53,51,0.12);">
+    <img src="a/tbdp.png" alt="The Big Dumb Project" style="height:15mm;width:auto;object-fit:contain;border-radius:1.5mm;">
+    <img src="a/ss-red.png" alt="Supershyft" style="height:12mm;width:12mm;object-fit:contain;">
+  </div>
+  <div style="margin:5mm 0 3mm 0;"><span style="display:inline-block;font-size:7pt;font-weight:700;letter-spacing:0.16em;color:#FFFFFF;background:#063533;padding:1.8mm 4mm;border-radius:99px;text-transform:uppercase;">The Experience Layer · Included in Every Package</span></div>
+  <h1 style="font-weight:400;font-size:23pt;line-height:1.2;margin:0 0 2mm 0;color:#063533;">The Health <em style="font-style:italic;color:#063533;">Arcade</em></h1>
+  <p style="font-size:9.5pt;line-height:1.55;margin:0 0 5mm 0;max-width:170mm;color:#063533;">Making health a celebration, not a chore. Bio-AI health assessments wrapped in moments of play, pause and nourishment, across four connected days.</p>
+  <div style="height:100mm;border-radius:2px;overflow:hidden;margin-bottom:5mm;"><img src="a/arcade.webp" alt="The Health Arcade setup with Longevity, Glow-Up and Game zones and a Health Bar" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
+  
+
+  <div style="font-size:7pt;font-weight:700;letter-spacing:0.14em;color:#CC203B;text-transform:uppercase;margin:0 0 2.5mm 0;">The Journey</div>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3mm;margin-bottom:4mm;"><div style="background:#063533;border-radius:2px;padding:3mm 3.5mm;"><div style="font-size:7pt;font-weight:700;letter-spacing:0.14em;color:#99D8E3;text-transform:uppercase;margin-bottom:1mm;">Day 0</div><div style="font-size:9pt;font-weight:700;color:#FFFFFF;margin-bottom:1mm;">Discover</div><div style="font-size:7.8pt;line-height:1.45;color:rgba(255,255,255,0.85);">Hosted opening evening, briefing and zones open.</div></div><div style="background:#063533;border-radius:2px;padding:3mm 3.5mm;"><div style="font-size:7pt;font-weight:700;letter-spacing:0.14em;color:#99D8E3;text-transform:uppercase;margin-bottom:1mm;">Day 1</div><div style="font-size:9pt;font-weight:700;color:#FFFFFF;margin-bottom:1mm;">Get Assessed</div><div style="font-size:7.8pt;line-height:1.45;color:rgba(255,255,255,0.85);">Blood collection, healthy food, goodie bags (Elite Performance).</div></div><div style="background:#063533;border-radius:2px;padding:3mm 3.5mm;"><div style="font-size:7pt;font-weight:700;letter-spacing:0.14em;color:#99D8E3;text-transform:uppercase;margin-bottom:1mm;">Day 2</div><div style="font-size:9pt;font-weight:700;color:#FFFFFF;margin-bottom:1mm;">Breather</div><div style="font-size:7.8pt;line-height:1.45;color:rgba(255,255,255,0.85);">No activity. Reports are processed and prepared.</div></div><div style="background:#063533;border-radius:2px;padding:3mm 3.5mm;"><div style="font-size:7pt;font-weight:700;letter-spacing:0.14em;color:#99D8E3;text-transform:uppercase;margin-bottom:1mm;">Day 3</div><div style="font-size:9pt;font-weight:700;color:#FFFFFF;margin-bottom:1mm;">Personalise</div><div style="font-size:7.8pt;line-height:1.45;color:rgba(255,255,255,0.85);">1:1 doctor consultations and the Health Passport.</div></div></div>
+  <div style="font-size:7pt;font-weight:700;letter-spacing:0.14em;color:#CC203B;text-transform:uppercase;margin:0 0 2.5mm 0;">The Zones</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3mm;margin-bottom:4mm;"><div style="background:#F3F3F4;border-radius:2px;padding:3mm 3.5mm;"><div style="font-size:9pt;font-weight:700;color:#063533;margin-bottom:1mm;">Longevity</div><div style="font-size:8pt;line-height:1.45;color:rgba(6,53,51,0.8);">Red light, zen music, massage chairs, stress toys.</div></div><div style="background:#F3F3F4;border-radius:2px;padding:3mm 3.5mm;"><div style="font-size:9pt;font-weight:700;color:#063533;margin-bottom:1mm;">Glow-Up</div><div style="font-size:8pt;line-height:1.45;color:rgba(6,53,51,0.8);">Glow sticks and glow accessories.</div></div><div style="background:#F3F3F4;border-radius:2px;padding:3mm 3.5mm;"><div style="font-size:9pt;font-weight:700;color:#063533;margin-bottom:1mm;">Game</div><div style="font-size:8pt;line-height:1.45;color:rgba(6,53,51,0.8);">Darts, catch the stick, ring toss, cup knockdown.</div></div><div style="background:#F3F3F4;border-radius:2px;padding:3mm 3.5mm;"><div style="font-size:9pt;font-weight:700;color:#063533;margin-bottom:1mm;">Health Bar</div><div style="font-size:8pt;line-height:1.45;color:rgba(6,53,51,0.8);">Health shots, electrolyte golgappas, salad and smoothie bar.</div></div><div style="background:#F3F3F4;border-radius:2px;padding:3mm 3.5mm;"><div style="font-size:9pt;font-weight:700;color:#063533;margin-bottom:1mm;">Content</div><div style="font-size:8pt;line-height:1.45;color:rgba(6,53,51,0.8);">Branded photo booth to capture and share.</div></div><div style="background:#F3F3F4;border-radius:2px;padding:3mm 3.5mm;"><div style="font-size:9pt;font-weight:700;color:#063533;margin-bottom:1mm;">Health Passport</div><div style="font-size:8pt;line-height:1.45;color:rgba(6,53,51,0.8);">Takeaway record of findings and recommendations.</div></div></div>
+  
+  <div style="margin-top:auto;padding-top:2mm;display:flex;justify-content:space-between;">
+    <span style="font-size:6.5pt;letter-spacing:0.2em;color:rgba(6,53,51,0.55);text-transform:uppercase;">The Big Dumb Project · SUPERSHYFT</span>
+    <span style="font-size:6.5pt;letter-spacing:0.15em;color:rgba(6,53,51,0.55);">04 / 08</span>
+  </div>
+</section>
+</div></div></div>
+  <div class="pw" id="p5"><div class="sheet"><div style="width: 210mm; height: 297mm; overflow: hidden; font-family: 'DM Sans', sans-serif">
+<section class="page" data-screen-label="05" style="width: 100%; height: 100%; background: #FFFFFF; font-family: 'DM Sans',sans-serif; padding: 20mm 15mm; display: flex; flex-direction: column; color: #FFFFFF">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:3mm;border-bottom:1px solid rgba(153,216,227,0.25);">
+    <img src="a/tbdp.png" alt="The Big Dumb Project" style="height:15mm;width:auto;object-fit:contain;border-radius:1.5mm;">
+    <img src="a/ss-red.png" alt="Supershyft" style="height:12mm;width:12mm;object-fit:contain;">
+  </div>
+
+  <div style="margin:5mm 0 3mm 0;">
+    <span style="display: inline-block; font-size: 7pt; font-weight: 700; letter-spacing: 0.16em; color: #FFFFFF; background: #063533; padding: 1.8mm 4mm; border-radius: 99px; text-transform: uppercase">Package 1</span>
+  </div>
+  <h1 style="font-weight: 400; font-size: 23pt; line-height: 1.2; margin: 0 0 3mm 0; color: #063533">Supershyft <em style="font-style: italic; color: #063533">Core+</em></h1>
+  <p style="font-size: 9pt; line-height: 1.6; margin: 0 0 3mm 0; max-width: 180mm; color: #063533">Core, extended with vitamin markers for a fuller picture of metabolic risk. Includes a 1:1 doctor consultation and The Health Arcade for every employee.</p>
+
+  <div style="background: #F3F3F4; border-radius: 2px; padding: 3mm 5mm; margin-bottom: 2.5mm; display: flex; align-items: center; gap: 7mm">
+    <div style="flex:1;">
+      <div style="font-size: 8pt; font-weight: 700; letter-spacing: 0.1em; color: #CC203B; text-transform: uppercase; margin-bottom: 2.5mm">Single Collection, Comprehensive</div>
+      <p style="font-size: 8.5pt; line-height: 1.55; color: rgba(6,53,51,0.8); margin: 0">69 clinical parameters across 8 categories from a single blood draw, reported in the Supershyft Bio-AI app.</p>
+    </div>
+    
+    
+  </div>
+
+  <table style="width:100%;border-collapse:collapse;">
+    <thead>
+      <tr style="background:#F3F3F4;">
+        <th style="text-align: left; padding: 1mm 3mm; font-size: 6.8pt; letter-spacing: 0.14em; color: rgba(6,53,51,0.7); text-transform: uppercase; font-weight: 700; width: 44mm">Category</th>
+        <th style="text-align: left; padding: 1mm 3mm; font-size: 6.8pt; letter-spacing: 0.14em; color: rgba(6,53,51,0.7); text-transform: uppercase; font-weight: 700">Included Parameters</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Lipid Profile</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">9 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Total Cholesterol, HDL Cholesterol (Direct), Triglycerides, Non-HDL Cholesterol, CHOL/HDL Ratio, LDL Cholesterol (Calculated), VLDL Cholesterol, LDL/HDL Ratio, HDL/LDL Ratio</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Liver Function Tests</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">12 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Albumin, Alkaline Phosphatase, Bilirubin Direct, Bilirubin Total, GGTP, Serum Proteins, SGOT (AST), SGPT (ALT), Bilirubin Indirect, Globulin, A/G Ratio, SGOT/SGPT Ratio</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Kidney Function Tests</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">12 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">BUN (Urea Nitrogen), Calcium Total, Chlorides, Creatinine, Sodium, Urea, Uric Acid, BUN/Creatinine Ratio, Urea/Creatinine Ratio, eGFR, Phosphorus (Inorganic), Potassium</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Iron Profile</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">4 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Serum Iron, TIBC, UIBC, Transferrin Saturation</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Thyroid Profile</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">3 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Free T3, Free T4, TSH (Ultra-sensitive)</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Complete Haemogram</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">25 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Absolute Basophil Count, Absolute Eosinophil Count, Absolute Lymphocyte Count, Absolute Monocyte Count, Absolute Neutrophil Count, ESR (Automated), Haemoglobin, MCH, MCHC, MCV, MPV, PCV (Haematocrit), Platelet Count, WBC Total Count, RDW, Neutrophils, Eosinophils, Lymphocytes, Monocytes, Basophils, RDW-CV, RCC, Red Blood Cells, GK Index, Mentzer Index</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Diabetes Profile</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">2 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Fasting Blood Sugar, HbA1c</td></tr>
+      <tr><td style="padding:1mm 3mm;vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Vitamins</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">2 PARAMETERS</div></td><td style="padding:1mm 3mm;vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Vitamin B12 (Cyanocobalamin), Vitamin D Total (25-Hydroxy)</td></tr>
+    </tbody>
+  </table>
+
+  <div style="display:flex;justify-content:center;margin-top:2mm;">
+    <div style="display:inline-flex;align-items:center;gap:2.5mm;background:#CC203B;border-radius:99px;padding:2.2mm 6mm;">
+      <span style="font-size:8.5pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">Supershyft Core+</span>
+      <span style="font-size:9.5pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">₹1,999 / employee</span>
+      <span style="font-size:7pt;color:rgba(255,255,255,0.85);white-space:nowrap;">excl. GST</span>
+    </div>
+  </div>
+
+  <div style="display:flex;justify-content:center;gap:3mm;margin-top:2mm;flex-wrap:wrap;">
+    <div style="display:inline-flex;align-items:center;gap:2.5mm;background:#063533;border-radius:99px;padding:2.2mm 5mm;"><span style="font-size:8pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">1:1 Doctor Consultation</span><span style="font-size:6.5pt;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#063533;background:#99D8E3;border-radius:99px;padding:0.8mm 2.5mm;white-space:nowrap;">Included</span></div>
+    <div style="display:inline-flex;align-items:center;gap:2.5mm;background:#063533;border-radius:99px;padding:2.2mm 5mm;"><span style="font-size:8pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">The Health Arcade</span><span style="font-size:6.5pt;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#063533;background:#99D8E3;border-radius:99px;padding:0.8mm 2.5mm;white-space:nowrap;">Included</span></div>
+  </div>
+
+  <div style="margin-top:auto;padding-top:2mm;display:flex;justify-content:space-between;">
+    <span style="font-size:6.5pt;letter-spacing:0.2em;color:rgba(6,53,51,0.55);text-transform:uppercase;">The Big Dumb Project · SUPERSHYFT</span>
+    <span style="font-size:6.5pt;letter-spacing:0.15em;color:rgba(6,53,51,0.55);">05 / 08</span>
+  </div>
+</section>
+</div></div></div>
+  <div class="pw" id="p6"><div class="sheet"><div style="width: 210mm; height: 297mm; overflow: hidden; font-family: 'DM Sans', sans-serif">
+<section class="page" data-screen-label="06" style="width: 100%; height: 100%; background: #FFFFFF; font-family: 'DM Sans',sans-serif; padding: 20mm 15mm; display: flex; flex-direction: column; color: #FFFFFF">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:3mm;border-bottom:1px solid rgba(153,216,227,0.25);">
+    <img src="a/tbdp.png" alt="The Big Dumb Project" style="height:15mm;width:auto;object-fit:contain;border-radius:1.5mm;">
+    <img src="a/ss-red.png" alt="Supershyft" style="height:12mm;width:12mm;object-fit:contain;">
+  </div>
+
+  <div style="margin:5mm 0 3mm 0;">
+    <span style="display: inline-block; font-size: 7pt; font-weight: 700; letter-spacing: 0.16em; color: #FFFFFF; background: #063533; padding: 1.8mm 4mm; border-radius: 99px; text-transform: uppercase">Package 2 · Men</span>
+  </div>
+  <h1 style="font-weight: 400; font-size: 23pt; line-height: 1.2; margin: 0 0 3mm 0; color: #063533">Elite Performance <em style="font-style: italic; color: #063533">Men</em></h1>
+  <p style="font-size: 9pt; line-height: 1.6; margin: 0 0 3mm 0; max-width: 180mm; color: #063533">A performance-grade panel for men: full organ health plus vitamins, inflammation, sleep and hormonal markers.</p>
+
+  <div style="background: #F3F3F4; border-radius: 2px; padding: 3mm 5mm; margin-bottom: 2.5mm; display: flex; align-items: center; gap: 7mm">
+    <div style="flex:1;">
+      <div style="font-size: 8pt; font-weight: 700; letter-spacing: 0.1em; color: #CC203B; text-transform: uppercase; margin-bottom: 2.5mm">Single Collection, Comprehensive</div>
+      <p style="font-size: 8.5pt; line-height: 1.55; color: rgba(6,53,51,0.8); margin: 0">96 clinical parameters across 12 categories from a single blood draw, reported in the Supershyft Bio-AI app.</p>
+    </div>
+    
+    
+  </div>
+
+  <table style="width:100%;border-collapse:collapse;">
+    <thead>
+      <tr style="background:#F3F3F4;">
+        <th style="text-align: left; padding: 1mm 3mm; font-size: 6.8pt; letter-spacing: 0.14em; color: rgba(6,53,51,0.7); text-transform: uppercase; font-weight: 700; width: 44mm">Category</th>
+        <th style="text-align: left; padding: 1mm 3mm; font-size: 6.8pt; letter-spacing: 0.14em; color: rgba(6,53,51,0.7); text-transform: uppercase; font-weight: 700">Included Parameters</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Lipid Profile</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">9 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Total Cholesterol, HDL Cholesterol (Direct), Triglycerides, Non-HDL Cholesterol, CHOL/HDL Ratio, LDL Cholesterol (Calculated), VLDL Cholesterol, LDL/HDL Ratio, HDL/LDL Ratio</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Liver Function Tests</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">12 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Albumin, Alkaline Phosphatase, Bilirubin Direct, Bilirubin Total, GGTP, Serum Proteins, SGOT (AST), SGPT (ALT), Bilirubin Indirect, Globulin, A/G Ratio, SGOT/SGPT Ratio</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Kidney Function Tests</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">12 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">BUN (Urea Nitrogen), Calcium Total, Chlorides, Creatinine, Sodium, Urea, Uric Acid, BUN/Creatinine Ratio, Urea/Creatinine Ratio, eGFR, Phosphorus (Inorganic), Potassium</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Iron Profile</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">4 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Serum Iron, TIBC, UIBC, Transferrin Saturation</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Thyroid Profile</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">3 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Free T3, Free T4, TSH (Ultra-sensitive)</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Complete Haemogram</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">25 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Absolute Basophil Count, Absolute Eosinophil Count, Absolute Lymphocyte Count, Absolute Monocyte Count, Absolute Neutrophil Count, ESR (Automated), Haemoglobin, MCH, MCHC, MCV, MPV, PCV (Haematocrit), Platelet Count, WBC Total Count, RDW, Neutrophils, Eosinophils, Lymphocytes, Monocytes, Basophils, RDW-CV, RCC, Red Blood Cells, GK Index, Mentzer Index</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Diabetes Profile</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">2 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Fasting Blood Sugar, HbA1c</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Vitamins</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">2 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Vitamin B12 (Cyanocobalamin), Vitamin D Total (25-Hydroxy)</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Inflammatory Markers</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">3 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">ESR (Erythrocyte Sedimentation Rate), hs-CRP, Homocysteine</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Sleep Markers</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">2 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Magnesium, Zinc</td></tr>
+      <tr><td style="padding:1mm 3mm;vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Hormonal Health</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">1 PARAMETER</div></td><td style="padding:1mm 3mm;vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Total Testosterone</td></tr>
+    </tbody>
+  </table>
+
+  <div style="display:flex;justify-content:center;margin-top:2mm;">
+    <div style="display:inline-flex;align-items:center;gap:2.5mm;background:#CC203B;border-radius:99px;padding:2.2mm 6mm;">
+      <span style="font-size:8.5pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">Elite Performance (Men)</span>
+      <span style="font-size:9.5pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">₹2,499 / employee</span>
+      <span style="font-size:7pt;color:rgba(255,255,255,0.85);white-space:nowrap;">excl. GST</span>
+    </div>
+  </div>
+
+  <div style="display:flex;justify-content:center;gap:3mm;margin-top:2mm;flex-wrap:wrap;">
+    <div style="display:inline-flex;align-items:center;gap:2.5mm;background:#063533;border-radius:99px;padding:2.2mm 5mm;"><span style="font-size:8pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">1:1 Doctor Consultation</span><span style="font-size:6.5pt;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#063533;background:#99D8E3;border-radius:99px;padding:0.8mm 2.5mm;white-space:nowrap;">Included</span></div>
+    <div style="display:inline-flex;align-items:center;gap:2.5mm;background:#063533;border-radius:99px;padding:2.2mm 5mm;"><span style="font-size:8pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">Wellness Goodie Bag</span><span style="font-size:6.5pt;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#063533;background:#99D8E3;border-radius:99px;padding:0.8mm 2.5mm;white-space:nowrap;">Included</span></div>
+    <div style="display:inline-flex;align-items:center;gap:2.5mm;background:#063533;border-radius:99px;padding:2.2mm 5mm;"><span style="font-size:8pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">The Health Arcade</span><span style="font-size:6.5pt;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#063533;background:#99D8E3;border-radius:99px;padding:0.8mm 2.5mm;white-space:nowrap;">Included</span></div>
+  </div>
+
+  <div style="margin-top:auto;padding-top:2mm;display:flex;justify-content:space-between;">
+    <span style="font-size:6.5pt;letter-spacing:0.2em;color:rgba(6,53,51,0.55);text-transform:uppercase;">The Big Dumb Project · SUPERSHYFT</span>
+    <span style="font-size:6.5pt;letter-spacing:0.15em;color:rgba(6,53,51,0.55);">06 / 08</span>
+  </div>
+</section>
+</div></div></div>
+  <div class="pw" id="p7"><div class="sheet"><div style="width: 210mm; height: 297mm; overflow: hidden; font-family: 'DM Sans', sans-serif">
+<section class="page" data-screen-label="07" style="width: 100%; height: 100%; background: #FFFFFF; font-family: 'DM Sans',sans-serif; padding: 20mm 15mm; display: flex; flex-direction: column; color: #FFFFFF">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:3mm;border-bottom:1px solid rgba(153,216,227,0.25);">
+    <img src="a/tbdp.png" alt="The Big Dumb Project" style="height:15mm;width:auto;object-fit:contain;border-radius:1.5mm;">
+    <img src="a/ss-red.png" alt="Supershyft" style="height:12mm;width:12mm;object-fit:contain;">
+  </div>
+
+  <div style="margin:5mm 0 3mm 0;">
+    <span style="display: inline-block; font-size: 7pt; font-weight: 700; letter-spacing: 0.16em; color: #FFFFFF; background: #063533; padding: 1.8mm 4mm; border-radius: 99px; text-transform: uppercase">Package 2 · Women</span>
+  </div>
+  <h1 style="font-weight: 400; font-size: 23pt; line-height: 1.2; margin: 0 0 3mm 0; color: #063533">Elite Performance <em style="font-style: italic; color: #063533">Women</em></h1>
+  <p style="font-size: 9pt; line-height: 1.6; margin: 0 0 3mm 0; max-width: 180mm; color: #063533">A performance-grade panel for women: full organ health plus vitamins, inflammation, sleep and hormonal markers.</p>
+
+  <div style="background: #F3F3F4; border-radius: 2px; padding: 3mm 5mm; margin-bottom: 2.5mm; display: flex; align-items: center; gap: 7mm">
+    <div style="flex:1;">
+      <div style="font-size: 8pt; font-weight: 700; letter-spacing: 0.1em; color: #CC203B; text-transform: uppercase; margin-bottom: 2.5mm">Single Collection, Comprehensive</div>
+      <p style="font-size: 8.5pt; line-height: 1.55; color: rgba(6,53,51,0.8); margin: 0">99 clinical parameters across 12 categories from a single blood draw, reported in the Supershyft Bio-AI app.</p>
+    </div>
+    
+    
+  </div>
+
+  <table style="width:100%;border-collapse:collapse;">
+    <thead>
+      <tr style="background:#F3F3F4;">
+        <th style="text-align: left; padding: 1mm 3mm; font-size: 6.8pt; letter-spacing: 0.14em; color: rgba(6,53,51,0.7); text-transform: uppercase; font-weight: 700; width: 44mm">Category</th>
+        <th style="text-align: left; padding: 1mm 3mm; font-size: 6.8pt; letter-spacing: 0.14em; color: rgba(6,53,51,0.7); text-transform: uppercase; font-weight: 700">Included Parameters</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Lipid Profile</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">9 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Total Cholesterol, HDL Cholesterol (Direct), Triglycerides, Non-HDL Cholesterol, CHOL/HDL Ratio, LDL Cholesterol (Calculated), VLDL Cholesterol, LDL/HDL Ratio, HDL/LDL Ratio</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Liver Function Tests</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">12 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Albumin, Alkaline Phosphatase, Bilirubin Direct, Bilirubin Total, GGTP, Serum Proteins, SGOT (AST), SGPT (ALT), Bilirubin Indirect, Globulin, A/G Ratio, SGOT/SGPT Ratio</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Kidney Function Tests</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">12 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">BUN (Urea Nitrogen), Calcium Total, Chlorides, Creatinine, Sodium, Urea, Uric Acid, BUN/Creatinine Ratio, Urea/Creatinine Ratio, eGFR, Phosphorus (Inorganic), Potassium</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Iron Profile</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">4 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Serum Iron, TIBC, UIBC, Transferrin Saturation</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Thyroid Profile</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">3 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Free T3, Free T4, TSH (Ultra-sensitive)</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Complete Haemogram</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">25 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Absolute Basophil Count, Absolute Eosinophil Count, Absolute Lymphocyte Count, Absolute Monocyte Count, Absolute Neutrophil Count, ESR (Automated), Haemoglobin, MCH, MCHC, MCV, MPV, PCV (Haematocrit), Platelet Count, WBC Total Count, RDW, Neutrophils, Eosinophils, Lymphocytes, Monocytes, Basophils, RDW-CV, RCC, Red Blood Cells, GK Index, Mentzer Index</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Diabetes Profile</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">2 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Fasting Blood Sugar, HbA1c</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Vitamins</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">2 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Vitamin B12 (Cyanocobalamin), Vitamin D Total (25-Hydroxy)</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Inflammatory Markers</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">3 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">ESR (Erythrocyte Sedimentation Rate), hs-CRP, Homocysteine</td></tr>
+      <tr><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Sleep Markers</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">2 PARAMETERS</div></td><td style="padding:1mm 3mm;border-bottom:1px solid rgba(6,53,51,0.12);vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">Magnesium, Zinc</td></tr>
+      <tr><td style="padding:1mm 3mm;vertical-align:top;"><div style="font-size:8.5pt;font-weight:700;color:#063533;">Hormonal Health</div><div style="font-size:6.5pt;letter-spacing:0.1em;color:#CC203B;text-transform:uppercase;margin-top:1mm;">4 PARAMETERS</div></td><td style="padding:1mm 3mm;vertical-align:top;font-size:8.3pt;line-height:1.5;color:rgba(6,53,51,0.8);">LH, FSH, Prolactin, Total Testosterone</td></tr>
+    </tbody>
+  </table>
+
+  <div style="display:flex;justify-content:center;margin-top:2mm;">
+    <div style="display:inline-flex;align-items:center;gap:2.5mm;background:#CC203B;border-radius:99px;padding:2.2mm 6mm;">
+      <span style="font-size:8.5pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">Elite Performance (Women)</span>
+      <span style="font-size:9.5pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">₹2,499 / employee</span>
+      <span style="font-size:7pt;color:rgba(255,255,255,0.85);white-space:nowrap;">excl. GST</span>
+    </div>
+  </div>
+
+  <div style="display:flex;justify-content:center;gap:3mm;margin-top:2mm;flex-wrap:wrap;">
+    <div style="display:inline-flex;align-items:center;gap:2.5mm;background:#063533;border-radius:99px;padding:2.2mm 5mm;"><span style="font-size:8pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">1:1 Doctor Consultation</span><span style="font-size:6.5pt;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#063533;background:#99D8E3;border-radius:99px;padding:0.8mm 2.5mm;white-space:nowrap;">Included</span></div>
+    <div style="display:inline-flex;align-items:center;gap:2.5mm;background:#063533;border-radius:99px;padding:2.2mm 5mm;"><span style="font-size:8pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">Wellness Goodie Bag</span><span style="font-size:6.5pt;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#063533;background:#99D8E3;border-radius:99px;padding:0.8mm 2.5mm;white-space:nowrap;">Included</span></div>
+    <div style="display:inline-flex;align-items:center;gap:2.5mm;background:#063533;border-radius:99px;padding:2.2mm 5mm;"><span style="font-size:8pt;font-weight:700;color:#FFFFFF;white-space:nowrap;">The Health Arcade</span><span style="font-size:6.5pt;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#063533;background:#99D8E3;border-radius:99px;padding:0.8mm 2.5mm;white-space:nowrap;">Included</span></div>
+  </div>
+
+  <div style="margin-top:auto;padding-top:2mm;display:flex;justify-content:space-between;">
+    <span style="font-size:6.5pt;letter-spacing:0.2em;color:rgba(6,53,51,0.55);text-transform:uppercase;">The Big Dumb Project · SUPERSHYFT</span>
+    <span style="font-size:6.5pt;letter-spacing:0.15em;color:rgba(6,53,51,0.55);">07 / 08</span>
+  </div>
+</section>
+</div></div></div>
+  <div class="pw" id="p8"><div class="sheet"><div style="width: 210mm; height: 297mm; overflow: hidden; font-family: 'DM Sans', sans-serif">
+<section class="page" data-screen-label="08" style="width:100%;height:100%;background:#063533;color:#FFFFFF;font-family:'DM Sans',sans-serif;padding:14mm 16mm;display:flex;flex-direction:column;">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:4mm;border-bottom:1px solid rgba(153,216,227,0.25);">
+    <img src="a/tbdp-white.png" alt="The Big Dumb Project" style="height:15mm;width:auto;object-fit:contain;">
+    <img src="a/ss-white.png" alt="Supershyft" style="height:12mm;width:12mm;object-fit:contain;">
+  </div>
+
+  <div style="margin:auto 0;display:flex;flex-direction:column;align-items:center;text-align:center;">
+    <img src="a/ss-white.png" alt="Supershyft" style="height:14mm;width:14mm;object-fit:contain;margin-bottom:8mm;">
+    <h1 style="font-weight:400;font-size:26pt;line-height:1.2;margin:0 0 7mm 0;color:#FFFFFF;">Thank you, <em style="font-style: italic; color: #FFFFFF">The Big Dumb Project.</em></h1>
+    <p style="font-size:9.5pt;line-height:1.7;color:#99D8E3;margin:0 0 10mm 0;max-width:118mm;">We're grateful for the opportunity to be considered as The Big Dumb Project's preventive healthcare partner. We look forward to bringing clinically comprehensive, Bio-AI-powered health screening to every employee at The Big Dumb Project.</p>
+    <div style="width:22mm;height:1px;background:rgba(153,216,227,0.35);margin-bottom:10mm;"></div>
+    <div style="display:flex;gap:14mm;margin-bottom:7mm;">
+      <div>
+        <div style="font-size: 6.8pt; font-weight: 700; letter-spacing: 0.18em; color: #99D8E3; margin-bottom: 2mm; text-transform: uppercase">Website</div>
+        <div style="font-size:9pt;color:#FFFFFF;">www.supershyft.com</div>
+      </div>
+      <div>
+        <div style="font-size: 6.8pt; font-weight: 700; letter-spacing: 0.18em; color: #99D8E3; text-transform: uppercase; margin-bottom: 2mm">Email</div>
+        <div style="font-size:9pt;color:#FFFFFF;">support@supershyft.com</div>
+      </div>
+    </div>
+    <div>
+      <div style="font-size: 6.8pt; font-weight: 700; letter-spacing: 0.18em; color: #99D8E3; text-transform: uppercase; margin-bottom: 2mm">Phone</div>
+      <div style="font-size:9pt;color:#FFFFFF;">+91 82095 12559</div>
+    </div>
+  </div>
+
+  <div style="margin-top:auto;padding-top:4mm;display:flex;justify-content:space-between;">
+    <span style="font-size:6.5pt;letter-spacing:0.2em;color:rgba(153,216,227,0.7);text-transform:uppercase;">The Big Dumb Project · SUPERSHYFT</span>
+    <span style="font-size:6.5pt;letter-spacing:0.15em;color:rgba(153,216,227,0.7);">08 / 08</span>
+  </div>
+</section>
+</div></div></div>
+ </div>
+</main>
+<div class="bar" id="bar" hidden><button class="ui" id="up" type="button" aria-label="Previous page">&#8593;</button><span class="n" id="cnt">Page 1 of 8</span><button class="ui" id="down" type="button" aria-label="Next page">&#8595;</button></div>
+<button class="ui tr" id="replay" type="button" hidden>Replay delivery</button>
+
+<!-- ============ KABOOTAR ON HIS STAND ============ -->
+<style>
+.pgn{position:absolute;width:440px;height:306px;transform-origin:230px 170px;filter:drop-shadow(2.5px 0 0 #fff) drop-shadow(-2.5px 0 0 #fff) drop-shadow(0 2.5px 0 #fff) drop-shadow(0 -2.5px 0 #fff)}
+.pgn img{position:absolute;left:0;top:0;width:440px;height:306px;pointer-events:none}
+.pgn .lw{transform-origin:176px 124px}.pgn .rw{transform-origin:296px 178px}.pgn .fu{transform-origin:80px 226px}.pgn .fl{transform-origin:108px 252px}
+.perch{position:fixed;right:max(2vw,8px);bottom:0;z-index:10;width:220px;height:250px;pointer-events:none;opacity:0;transition:opacity .4s}
+.perch.on{opacity:1}
+.perch svg{position:absolute;inset:0}
+.bird{position:absolute;left:0;top:0;width:440px;height:306px;transform-origin:0 0;pointer-events:auto;cursor:pointer;background:none;border:0;padding:0}
+.bird .pgn{left:0;top:0}
+.perched .lw{transform:rotate(-14deg)}.perched .rw{transform:rotate(12deg)}.perched .fu{transform:rotate(-34deg)}.perched .fl{transform:rotate(-30deg)}
+.perched .pgn{animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px) rotate(-1.5deg)}}
+.perched.flutter .lw{animation:lwf .16s ease-in-out 6 alternate}
+.perched.flutter .rw{animation:rwf .16s ease-in-out 6 alternate}
+@keyframes lwf{from{transform:rotate(-14deg)}to{transform:rotate(30deg)}}
+@keyframes rwf{from{transform:rotate(12deg)}to{transform:rotate(-26deg)}}
+.flying .lw{animation:lwf .15s ease-in-out infinite alternate}
+.flying .rw{animation:rwf .15s ease-in-out infinite alternate}
+.bubble{position:fixed;right:max(2vw,8px);bottom:258px;z-index:11;width:270px;padding:14px 16px;border-radius:18px;font:400 15px/1.45 "DM Sans",sans-serif;color:#063533;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.4);opacity:0;transform:translateY(8px) scale(.96);transform-origin:80% 100%;transition:.3s;pointer-events:none}
+.bubble.on{opacity:1;transform:none}
+.bubble::after{content:"";position:absolute;right:76px;bottom:-8px;width:16px;height:16px;background:#fff;transform:rotate(45deg)}
+.bubble b{display:block;color:#CC203B;font-weight:700;font-size:13px;margin-bottom:2px}
+@media(max-width:1279px){.perch{transform:scale(.72);transform-origin:100% 100%}.bubble{bottom:186px;width:240px}}
+@media(max-width:760px){.perch{transform:scale(.5)}.bubble{bottom:132px;width:220px;font-size:14px}.bar{left:16px}.col{padding-top:80px}}
+</style>
+<div class="perch" id="perch">
+ <svg viewBox="0 0 220 250" aria-hidden="true">
+  <defs>
+   <linearGradient id="pole" x1="0" x2="1"><stop offset="0" stop-color="#7fc6cf"/><stop offset=".5" stop-color="#d9f3f5"/><stop offset="1" stop-color="#4d9aa4"/></linearGradient>
+   <linearGradient id="barg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3f6f7"/><stop offset="1" stop-color="#5aa3ac"/></linearGradient>
+  </defs>
+  <ellipse cx="120" cy="244" rx="70" ry="9" fill="rgba(0,0,0,.35)"/>
+  <rect x="62" y="232" width="116" height="12" rx="6" fill="url(#barg)"/>
+  <rect x="115" y="128" width="10" height="106" rx="5" fill="url(#pole)"/>
+  <rect x="20" y="122" width="190" height="11" rx="5.5" fill="url(#barg)"/>
+  <circle cx="20" cy="127.5" r="7" fill="#CC203B"/><circle cx="210" cy="127.5" r="7" fill="#CC203B"/>
+  <g transform="translate(126 140)"><path d="M0 0 L0 14" stroke="#99D8E3" stroke-width="1.5"/><rect x="-22" y="14" width="44" height="18" rx="4" fill="#CC203B"/><text x="0" y="27" text-anchor="middle" font-size="9.5" font-family="DM Sans,sans-serif" fill="#fff" font-weight="700">TBDP</text></g>
+ </svg>
+ <button class="bird perched" id="bird" type="button" aria-label="Kabootar. Tap for his comment on this page"></button>
+</div>
+<div class="bubble" id="bubble" role="status"><b>Kabootar</b><span id="say"></span></div>
+
+<!-- ============ LETTER SCREEN (the delivery) ============ -->
+<style>
+.intro{position:fixed;inset:0;z-index:30;overflow:hidden;transition:opacity .7s}
+.stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+.ititle{position:absolute;left:0;right:0;top:70px;text-align:center}
+.ititle small{display:block;color:#99D8E3;font-size:24px;font-weight:500}
+.ititle div{font-size:56px;font-style:italic;letter-spacing:-.02em}
+.env{position:absolute;left:0;top:0;width:440px;height:290px;transform-origin:220px 145px;perspective:1000px;cursor:default;border:0;padding:0;background:none;font:inherit}
+.env.ready{cursor:pointer}
+.env .bk{position:absolute;inset:0;border-radius:14px;background:#d3e1df;box-shadow:0 22px 40px rgba(0,0,0,.4)}
+.env .pk2{position:absolute;left:0;top:0;width:440px;height:290px;z-index:3}
+.env .lbl{position:absolute;left:0;right:0;top:198px;text-align:center;color:#063533;font-size:18px;font-weight:500;z-index:4}
+.env .lbl small{display:block;color:#CC203B;font-size:11px;font-weight:700;letter-spacing:.3em;margin-top:2px}
+.env .flap{position:absolute;left:0;top:0;width:440px;height:168px;clip-path:polygon(0 0,100% 0,50% 100%);background:#f6f5f0;transform-origin:50% 0;z-index:5}
+.env .flap::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 60%,rgba(6,53,51,.08))}
+.env .seal{position:absolute;left:186px;top:118px;width:68px;height:68px;border-radius:50%;background:#CC203B;display:grid;place-items:center;z-index:6;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.env .seal img{width:50px;height:50px}
+.letter{position:absolute;left:35px;top:0;width:370px;height:523px;z-index:2;overflow:hidden;border-radius:3px;box-shadow:0 10px 30px rgba(0,0,0,.3);transform-origin:50% 50%;visibility:hidden}
+.letter .sheet{--s:.466;box-shadow:none}
+.hint{position:absolute;left:0;right:0;top:770px;text-align:center;font-size:26px;color:#99D8E3;opacity:0;transition:opacity .5s}
+.hint.on{opacity:1;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.55}}
+.spk{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);background:#fff;pointer-events:none}
+.lines{position:absolute;left:0;top:0;width:220px;height:150px}
+.lines i{position:absolute;left:0;height:6px;border-radius:3px;background:rgba(255,255,255,.4)}
+.skip{position:absolute;left:50%;bottom:24px;transform:translateX(-50%)}
+</style>
+<div class="intro" id="intro">
+ <div class="bg" aria-hidden="true"></div>
+ <div class="stage" id="stage">
+  <div class="ititle" id="ititle"><small>Special delivery for</small><div>The Big Dumb Project</div></div>
+  <div class="lines" id="lines"><i style="top:0;width:150px"></i><i style="top:70px;width:210px"></i><i style="top:140px;width:130px"></i></div>
+  <div class="env" id="env" role="button" tabindex="0" aria-label="Open the letter">
+   <span class="bk"></span>
+   <span class="letter" id="letter"><span class="sheet" style="display:block"><div style="width: 210mm; height: 297mm; overflow: hidden; font-family: 'DM Sans', sans-serif">
+<section class="page" data-screen-label="01" style="width: 100%; height: 100%; background: #FFFFFF; color: #063533; font-family: 'DM Sans',sans-serif; padding: 14mm 16mm; display: flex; flex-direction: column">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:4mm;border-bottom:1px solid rgba(153,216,227,0.25);">
+    <img src="a/tbdp.png" aria-hidden="true" alt="The Big Dumb Project" style="height:15mm;width:auto;object-fit:contain;border-radius:1.5mm;">
+    <img src="a/ss-red.png" aria-hidden="true" alt="Supershyft" style="height:12mm;width:12mm;object-fit:contain;">
+  </div>
+
+  <div role="presentation" style="font-family: 'DM Sans',sans-serif; font-weight: 400; font-size: 26pt; line-height: 1.2; margin: 12mm 0 6mm 0; color: #063533">Dear HR,<br data-om-id="494df63f:15"><em data-om-id="494df63f:16" style="font-style: italic; color: rgb(6, 53, 51); font-weight: 400">Welcome.</em></div>
+  <div style="height:1px;background:rgba(153,216,227,0.25);margin-bottom:8mm;"></div>
+
+  <p style="font-size: 9.5pt; line-height: 1.65; color: #063533; margin: 0 0 5mm 0; max-width: 145mm">Thank you for considering us for The Big Dumb Project team's Personalised Health Programme this year. A team that does its best work at full energy deserves health data to match.</p>
+  <p style="font-size: 9.5pt; line-height: 1.65; color: #063533; margin: 0 0 10mm 0; max-width: 145mm">We will not just provide your employees with annual check-ups; we will transform them into a preventive, Bio-AI-powered health experience.</p>
+
+  <div style="background: #F3F3F4; border: 1px solid rgba(153,216,227,0.2); border-left: 2.5px solid #CC203B; border-radius: 2px; padding: 6mm 7mm; margin-bottom: 8mm">
+    <div style="display:flex;align-items:center;gap:2mm;margin-bottom:3.5mm;">
+      <span style="width:4px;height:4px;border-radius:50%;background:#CC203B;display:inline-block;"></span>
+      <span style="font-size: 7.5pt; font-weight: 500; letter-spacing: 0.2em; color: #063533; text-transform: uppercase">Program Thesis</span>
+    </div>
+    <div role="presentation" style="font-family: 'DM Sans',sans-serif; font-weight: 700; font-size: 13pt; margin: 0 0 3mm 0; color: #063533">From checkup to health transformation.</div>
+    <p style="font-size: 9pt; line-height: 1.6; color: #063533; margin: 0; max-width: 155mm">Each employee receives a clinically comprehensive screening backed by Bio-AI intelligence: predicting risks, scoring metabolic health and delivering personalised insights that drive real lifestyle change.</p>
+  </div>
+
+  <div style="display:flex;gap:4mm;">
+    
+    <div style="flex: 1; position: relative; background: #F3F3F4; border: 1px solid rgba(153,216,227,0.2); border-radius: 2px; padding: 5mm">
+      <span style="position:absolute;top:3mm;right:3mm;width:3mm;height:3mm;border-top:1.5px solid #CC203B;border-right:1.5px solid #CC203B;"></span>
+      <div style="font-size: 6.5pt; font-weight: 500; letter-spacing: 0.16em; color: #063533; text-transform: uppercase; margin-bottom: 4mm"><b>Bio-AI Intelligence</b></div>
+      <div style="display:flex;align-items:baseline;gap:1.5mm;margin-bottom:2mm;"><span style="font-size: 19pt; color: #CC203B; font-weight: 700">10</span><span style="font-size: 7.5pt; color: #063533">models</span></div>
+      <div style="font-size: 8.5pt; font-weight: 700; color: #063533; margin-bottom: 2.5mm">Disease risk categories</div>
+      <div style="font-size: 7.5pt; line-height: 1.5; color: #063533">Predictive scoring across major metabolic and hormonal conditions.</div>
+    </div>
+    <div style="flex: 1; position: relative; background: #F3F3F4; border: 1px solid rgba(153,216,227,0.2); border-radius: 2px; padding: 5mm">
+      <span style="position:absolute;top:3mm;right:3mm;width:3mm;height:3mm;border-top:1.5px solid #CC203B;border-right:1.5px solid #CC203B;"></span>
+      <div style="font-size: 6.5pt; font-weight: 500; letter-spacing: 0.16em; color: #063533; text-transform: uppercase; margin-bottom: 4mm"><b>Actionable Insights</b></div>
+      <div style="display:flex;align-items:baseline;gap:1.5mm;margin-bottom:2mm;"><span style="font-size: 19pt; font-weight: 700; color: #CC203B">HR</span><span style="font-size: 7.5pt; color: #063533">tools</span></div>
+      <div style="font-size: 8.5pt; font-weight: 700; color: #063533; margin-bottom: 2.5mm">Dashboard &amp; analytics</div>
+      <div style="font-size: 7.5pt; line-height: 1.5; color: #063533">Workforce reporting plus individual Bio-AI risk scoring.</div>
+    </div><div style="flex: 1; position: relative; background: #F3F3F4; border: 1px solid rgba(153,216,227,0.2); border-radius: 2px; padding: 5mm">
+      <span style="position:absolute;top:3mm;right:3mm;width:3mm;height:3mm;border-top:1.5px solid #CC203B;border-right:1.5px solid #CC203B;"></span>
+      <div style="font-size: 6.5pt; font-weight: 500; letter-spacing: 0.16em; color: #063533; text-transform: uppercase; margin-bottom: 4mm"><b>Clinically Comprehensive</b></div>
+      <div style="display:flex;flex-wrap:nowrap;align-items:baseline;gap:1.5mm;margin-bottom:2mm;white-space:nowrap;"><span style="font-size: 19pt; font-weight: 700; color: #CC203B; white-space: nowrap; flex: 0 0 auto">69‑99</span><span style="font-size: 7.5pt; color: #063533; white-space: nowrap; flex: 0 0 auto">parameters</span></div>
+      <div style="font-size: 8.5pt; font-weight: 700; color: #063533; margin-bottom: 2.5mm">Up to 12 health categories</div>
+      <div style="font-size: 7.5pt; line-height: 1.5; color: #063533">One single blood collection; panel tailored by employee gender.</div>
+    </div>
+  </div>
+
+  <div style="margin-top:auto;padding-top:4mm;display:flex;justify-content:space-between;">
+    <span style="font-size: 6.5pt; letter-spacing: 0.2em; color: rgba(6,53,51,0.55); text-transform: uppercase">The Big Dumb Project · SUPERSHYFT</span>
+    <span style="font-size: 6.5pt; letter-spacing: 0.15em; color: rgba(6,53,51,0.55)">01 / 08</span>
+  </div>
+</section>
+</div></span></span>
+   <svg class="pk2" viewBox="0 0 440 290" aria-hidden="true"><path d="M14 0 L220 162 L426 0 Q440 0 440 14 L440 276 Q440 290 426 290 L14 290 Q0 290 0 276 L0 14 Q0 0 14 0Z" fill="#faf9f5"/><path d="M0 290 L220 145 L440 290Z" fill="#eeede7"/><path d="M4 287 L220 145 L436 287" fill="none" stroke="rgba(6,53,51,.18)" stroke-width="1.5"/><path d="M6 4 L220 162 L434 4" fill="none" stroke="rgba(6,53,51,.12)" stroke-width="1.5"/></svg>
+   <span class="lbl">For The Big Dumb Project<small>FROM SUPERSHYFT</small></span>
+   <span class="flap" id="flap"></span>
+   <span class="seal" id="seal"><img src="a/ss-white.png" alt=""></span>
+  </div>
+  <div class="hint" id="hint">Tap the letter to open it</div>
+  <div class="pgn" id="ipg"></div>
+ </div>
+ <button class="ui skip" id="skip" type="button">Skip to the proposal</button>
+</div>
+
+<script>
+{
+const PIECES=['rw','fu','fl','body','lw'];
+const mkPig=el=>{el.innerHTML=PIECES.map(n=>`<img class="${n}" src="a/pg-${n}.png" alt="">`).join('');return Object.fromEntries(PIECES.map(n=>[n,el.querySelector('.'+n)]))};
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),seg=(t,a,b)=>clamp((t-a)/(b-a)),sm=x=>x*x*(3-2*x),eio=x=>.5-.5*Math.cos(Math.PI*x),eoc=x=>1-(1-x)**3,eic=x=>x**3,lerp=(a,b,u)=>a+(b-a)*u;
+const eob=(x,s=1.7)=>{x-=1;return x*x*((s+1)*x+s)+1};
+
+/* ---------- proposal view ---------- */
+const pv=document.getElementById('pv'),col=document.getElementById('col'),pws=[...col.querySelectorAll('.pw')],bar=document.getElementById('bar'),cnt=document.getElementById('cnt'),replay=document.getElementById('replay');
+function scalePages(){const s=Math.min(1,(innerWidth-32)/794);document.documentElement.style.setProperty('--s',s)}
+scalePages();addEventListener('resize',()=>{scalePages();fit()});
+let cur=-1;
+const goPage=i=>{i=Math.max(0,Math.min(pws.length-1,i));pv.scrollTo({top:pws[i].offsetTop-24,behavior:'smooth'})};
+document.getElementById('up').onclick=()=>goPage(cur-1);document.getElementById('down').onclick=()=>goPage(cur+1);
+function track(){const mid=pv.scrollTop+innerHeight*.45;let i=0;pws.forEach((p,j)=>{if(p.offsetTop<=mid)i=j});if(i!==cur){cur=i;cnt.textContent=`Page ${i+1} of ${pws.length}`;if(pv.classList.contains('on'))comment(i)}}
+pv.addEventListener('scroll',track,{passive:true});
+document.addEventListener('keydown',e=>{if(state!=='done'){if(e.key==='Escape'){e.preventDefault();toProposal(true)}if((e.key==='Enter'||e.key===' ')&&state==='wait'){e.preventDefault();openLetter()}return}
+ if(e.key==='ArrowDown'||e.key==='PageDown'){e.preventDefault();goPage(cur+1)}if(e.key==='ArrowUp'||e.key==='PageUp'){e.preventDefault();goPage(cur-1)}});
+
+/* ---------- Kabootar ---------- */
+const bird=document.getElementById('bird'),bub=document.getElementById('bubble'),sayEl=document.getElementById('say'),perch=document.getElementById('perch');
+bird.innerHTML='<div class="pgn"></div>';mkPig(bird.firstChild);
+const BS=.4;bird.style.transform=`translate(16px,8px) scale(${BS})`;
+const SAYS=["Kabootar here, special delivery for team TBDP. Scroll down, I'll keep you company.","All four of these come with every package. Yes, even the arcade.","Tap through this one slowly. That dashboard is your HR team's new favourite tab.","Screening day, but make it an arcade. Darts, golgappas and a photo booth.","Package 1: full body essentials plus vitamins, doctor consult and the arcade included.","Elite Performance comes with the goodie bag. Just saying.","Same Elite depth, with the women's hormonal panel.","Message delivered. Over and out."];
+let bt,saidAt=-1;
+function say(txt,ms){sayEl.textContent=txt;bub.classList.add('on');clearTimeout(bt);if(ms)bt=setTimeout(()=>bub.classList.remove('on'),ms)}
+function hop(){bird.classList.remove('flutter');void bird.offsetWidth;bird.classList.add('flutter')}
+function comment(i){hop();if(innerWidth>760&&saidAt!==i){saidAt=i;say(SAYS[i],4200)}}
+bird.addEventListener('click',()=>{if(bub.classList.contains('on'))bub.classList.remove('on');else{say(SAYS[Math.max(0,cur)],5200);hop()}});
+function arrive(quick){perch.classList.add('on');if(quick){comment(cur);return}
+ bird.classList.add('flying');bird.classList.remove('perched');
+ bird.animate([{transform:`translate(320px,-560px) scale(${BS}) rotate(-12deg)`},{transform:`translate(120px,-170px) scale(${BS}) rotate(-6deg)`,offset:.6},{transform:`translate(16px,8px) scale(${BS})`}],{duration:1500,easing:'cubic-bezier(.2,.7,.2,1)'}).onfinish=()=>{bird.classList.remove('flying');bird.classList.add('perched');saidAt=-1;comment(cur)}}
+
+/* ---------- the delivery ---------- */
+const intro=document.getElementById('intro'),stage=document.getElementById('stage'),env=document.getElementById('env'),letter=document.getElementById('letter'),flapEl=document.getElementById('flap'),seal=document.getElementById('seal'),ititle=document.getElementById('ititle'),lines=document.getElementById('lines'),hint=document.getElementById('hint');
+const ipgEl=document.getElementById('ipg'),IP=mkPig(ipgEl);
+const bez=(p0,p1,p2,p3,u)=>{const m=1-u;return[0,1].map(k=>m**3*p0[k]+3*m*m*u*p1[k]+3*m*u*u*p2[k]+u**3*p3[k])};
+const T_REL=4.7,HOVER=[860,500],LAND=[960,540],K=1.3,EW=440,EH=290,T_LAND=8.0,T_OPEN=8.4,T_END=11.0;
+function pigState(t){
+ if(t<3.5){const P=[[-520,760],[160,180],[560,640],HOVER];const u=eio(seg(t,.2,3.5)),u2=eio(seg(t+.02,.2,3.5));const p=bez(...P,u),q=bez(...P,u2);const vx=(q[0]-p[0])/.02,vy=(q[1]-p[1])/.02;
+  return[p[0],p[1],clamp(-Math.atan2(vy,Math.max(vx,1))*180/Math.PI*.35,-14,14),K,clamp(Math.hypot(vx,vy)/900)]}
+ if(t<5){const lift=t>T_REL?-18*eob(seg(t,T_REL,T_REL+.35)):0;return[HOVER[0]+Math.sin((t-3.5)*2.1)*6,HOVER[1]+lift,2*Math.sin((t-3.5)*1.7),K,0]}
+ const u=eic(seg(t,5,6.7)),p=bez([HOVER[0],HOVER[1]-18],[1200,300],[1700,60],[2500,-380],u);return[p[0],p[1],lerp(0,15,eoc(seg(t,5,5.6))),K*lerp(1,.72,u),clamp(u*2.2)]}
+const pigPt=(px,py,cx,cy,tl,k)=>{const x=px-230,y=py-170,r=tl*Math.PI/180,c=Math.cos(r),s=Math.sin(r);return[cx+k*(x*c+y*s),cy+k*(-x*s+y*c)]};
+function heldEnv(t){const[cx,cy,tl,k,sp]=pigState(t);const[gx,gy]=pigPt(34,268,cx,cy,tl,k);const s0=.5,ang=tl+7*Math.sin(2*Math.PI*.9*t-.6)-9*sp-6;const ax=-.2*EW*s0,ay=-.46*EH*s0,r=ang*Math.PI/180,c=Math.cos(r),s=Math.sin(r);return[gx-(ax*c+ay*s),gy-(-ax*s+ay*c),ang,s0,1]}
+const REL=heldEnv(T_REL-1/30);
+function envState(t){if(t<T_REL)return heldEnv(t);const t1=7.6,u=seg(t,T_REL,t1),[x0,y0,a0,s0]=REL,w=2*Math.PI*.72*(t-T_REL);
+ const yy=lerp(y0,LAND[1],eio(u)**1.05),xx=lerp(x0,LAND[0],sm(u))+150*(1-u)**1.1*Math.sin(w),vel=Math.cos(w)*(1-u)**1.1;
+ const ang=lerp(a0,0,sm(seg(t,T_REL,T_REL+.6)))*(1-sm(u))+17*vel*sm(seg(t,T_REL,T_REL+.5));let sc=lerp(s0,1,eio(u));const sy=1-.22*(1-u)*Math.abs(Math.sin(w));if(t>t1)sc*=1+.025*Math.sin(Math.PI*seg(t,t1,t1+.4));return[xx,yy,ang,sc,sy]}
+function flap(t,hz){const th=2*Math.PI*hz*t,f=Math.sin(th+.45*Math.sin(th));return[lerp(-16,30,(f+1)/2),lerp(14,-26,(f+1)/2),f]}
+function burst(x,y,n,r0,r1,col){for(let i=0;i<n;i++){const a=(i*360/n+15)*Math.PI/180,e=document.createElement('i');e.className='spk';e.style.background=col;e.style.left=x+'px';e.style.top=y+'px';stage.appendChild(e);e.animate([{transform:`translate(${Math.cos(a)*r0}px,${Math.sin(a)*r0}px) scale(1)`,opacity:1},{transform:`translate(${Math.cos(a)*r1}px,${Math.sin(a)*r1}px) scale(.4)`,opacity:0}],{duration:700,easing:'cubic-bezier(.2,.8,.2,1)'}).onfinish=()=>e.remove()}}
+function fit(){const vw=innerWidth,vh=innerHeight,s=Math.min(vh/1080,vw/(vw<vh?820:1920));stage.style.transform=`scale(${s}) translate(-960px,-540px)`}
+let state='off',t0=0,tOpen=0,raf=0,fired={},waitStart=0;
+function tick(now){
+ let t;
+ if(state==='fly'){t=(now-t0)/1000;if(t>=T_LAND){state='wait';waitStart=now;env.classList.add('ready');hint.classList.add('on')}}
+ if(state==='wait')t=T_LAND;
+ if(state==='open'){t=T_OPEN+(now-tOpen)/1000;if(t>=T_END){toProposal();return}}
+ render(t,state==='wait'?(now-waitStart)/1000:0);raf=requestAnimationFrame(tick)}
+function render(t,w){
+ ititle.style.opacity=sm(seg(t,.4,1.1))*(1-sm(seg(t,2.6,3.3)));
+ const[cx,cy0,tl,k,sp]=pigState(t),[lw,rw,f]=flap(t,t<3.5?3.3:3.7),cy=cy0+7*f;
+ const feet=t>=T_REL?20*eob(seg(t,T_REL,T_REL+.2),2)*(1-sm(seg(t,5.4,5.9))):0;
+ ipgEl.style.display=t<6.8?'':'none';
+ ipgEl.style.transform=`translate(${cx-230}px,${cy-170}px) rotate(${-tl}deg) scale(${k})`;
+ IP.lw.style.transform=`rotate(${lw}deg)`;IP.rw.style.transform=`rotate(${rw}deg)`;IP.fu.style.transform=`rotate(${-feet}deg)`;IP.fl.style.transform=`rotate(${-feet*1.1}deg)`;
+ lines.style.opacity=sp*.9;lines.style.transform=`translate(${cx-180*k/1.3-220}px,${cy-55}px)`;
+ let[ex,ey,ea,es,esy]=envState(t);
+ if(w){ey+=Math.sin(w*1.8)*7;ea+=Math.sin(w*1.3)*1.2}
+ // opening (times shifted so the letter opens only when tapped)
+ const o=t-T_OPEN;
+ const drop=1100*eic(seg(o,1,1.75));ey+=drop;
+ env.style.transform=`translate(${ex-220}px,${ey-145}px) rotate(${-ea}deg) scale(${es},${es*esy})`;
+ seal.style.transform=`scale(${1-eic(seg(o,0,.25))})`;
+ const deg=eio(seg(o,.2,.75))*178;flapEl.style.transform=`rotateX(${deg}deg)`;flapEl.style.zIndex=deg>90?1:5;flapEl.style.background=deg>90?'#e1ebe9':'#f6f5f0';
+ const rise=lerp(.15*EH+40,-.75*EH,eio(seg(o,.75,1.35))),zu=eio(seg(o,1.35,2.4));
+ const cyLocal=rise+261.5,target=540-(LAND[1]-145),yC=cyLocal+lerp(0,target-cyLocal,zu)-drop/es,cs=lerp(1,1.95,zu);
+ letter.style.transform=`translateY(${yC-261.5}px) scale(${cs})`;
+ const bottom=yC+261.5*cs;letter.style.clipPath=`inset(-500px -500px ${o<1.6?Math.max(0,(bottom-290)/cs):0}px -500px)`;
+ letter.style.visibility=o>.3?'visible':'hidden';
+ if(t>=T_REL&&!fired.r){fired.r=1;burst(REL[0],REL[1]-EH*.25,6,20,95,'#fff')}
+ if(o>=.05&&!fired.o){fired.o=1;burst(LAND[0],LAND[1]-EH*.5,8,60,230,'#99D8E3')}
+ intro.style.opacity=1-sm(seg(o,2.15,2.6));
+}
+function openLetter(){if(state!=='wait')return;state='open';tOpen=performance.now();env.classList.remove('ready');hint.classList.remove('on')}
+env.addEventListener('click',openLetter);
+function startIntro(){if(matchMedia('(prefers-reduced-motion: reduce)').matches){toProposal(true);return}
+ cancelAnimationFrame(raf);state='fly';fired={};intro.style.display='';intro.style.opacity=1;env.classList.remove('ready');hint.classList.remove('on');
+ pv.classList.remove('on');perch.classList.remove('on');bub.classList.remove('on');bar.hidden=true;replay.hidden=true;fit();t0=performance.now();raf=requestAnimationFrame(tick)}
+function toProposal(quick){cancelAnimationFrame(raf);state='done';intro.style.display='none';pv.classList.add('on');bar.hidden=false;replay.hidden=false;
+ pv.style.scrollBehavior='auto';pv.scrollTop=0;pv.style.scrollBehavior='';cur=-1;track();
+ try{history.replaceState(null,'','#proposal')}catch(e){}arrive(quick)}
+document.getElementById('skip').onclick=()=>toProposal(true);
+replay.onclick=()=>{try{history.replaceState(null,'','#delivery')}catch(e){}startIntro()};
+addEventListener('hashchange',()=>{if(location.hash==='#proposal'&&state!=='done')toProposal(true);if(location.hash==='#delivery'&&state==='done')startIntro()});
+if(location.hash==='#proposal')toProposal(true);else startIntro();
+}
+</script>
+</body>
+</html>
